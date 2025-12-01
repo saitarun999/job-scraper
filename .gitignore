@@ -1,0 +1,15 @@
+# Sensitive files
+.env
+jobs.db
+
+# System junk
+.DS_Store
+
+# Playwright cache
+playwright/
+
+# Document
+document/TargetCompanies.docx
+
+# JSON temp files
+job_links.json
